@@ -1,14 +1,15 @@
 body {
   margin:0;
   font-family: Arial;
-  color:#fff;
   background: radial-gradient(circle,#0f0f11,#001f2f);
+  color:#fff;
 }
 
 .app {
-  padding:20px;
   max-width:400px;
   margin:auto;
+  padding:20px;
+  text-align:center;
 }
 
 .ring {
@@ -52,6 +53,8 @@ button {
   border:none;
   border-radius:10px;
   background:#00c6ff;
+  color:#000;
+  font-weight:bold;
 }
 
 canvas {
