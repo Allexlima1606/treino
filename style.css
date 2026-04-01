@@ -1,0 +1,59 @@
+body {
+  margin:0;
+  font-family: Arial;
+  color:#fff;
+  background: radial-gradient(circle,#0f0f11,#001f2f);
+}
+
+.app {
+  padding:20px;
+  max-width:400px;
+  margin:auto;
+}
+
+.ring {
+  width:140px;
+  height:140px;
+  margin:20px auto;
+  border-radius:50%;
+  background: conic-gradient(#00c6ff var(--progress), #222 0%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.ring-inner {
+  width:100px;
+  height:100px;
+  background:#0f0f11;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+li {
+  background:#111;
+  margin:10px 0;
+  padding:15px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+.concluido {
+  background:#00ff95;
+  color:#000;
+}
+
+button {
+  width:100%;
+  margin-top:10px;
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  background:#00c6ff;
+}
+
+canvas {
+  margin-top:20px;
+}
